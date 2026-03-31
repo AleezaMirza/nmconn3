@@ -1,0 +1,48 @@
+{
+  "app": {
+    "name": "NMConnect3",
+    "tagline": "समुदायों को जोड़ना, नेताओं को सशक्त बनाना",
+    "description": "NMConnect3 स्थानीय समुदाय विकास और जुड़ाव की पहल"
+  },
+  "nav": {
+    "home": "होम",
+    "areas": "क्षेत्र",
+    "about": "हमारे बारे में",
+    "contact": "संपर्क"
+  },
+  "regions": {
+    "selectRegion": "एक क्षेत्र चुनें"
+  },
+  "areas": {
+    "title": "हमारे क्षेत्र",
+    "subtitle": "समर्पित नेताओं के नेतृत्व में छह जीवंत क्षेत्र",
+    "development": "विकास",
+    "community": "समुदाय",
+    "forum": "मंच",
+    "events": "कार्यक्रम"
+  },
+  "leader": {
+    "title": "क्षेत्र नेता",
+    "activities": "हाल की गतिविधियाँ",
+    "viewProfile": "प्रोफ़ाइल देखें"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "logout": "लॉगआउट",
+    "loginToAccess": "क्षेत्रों तक पहुंचने के लिए लॉगिन करें",
+    "selectUser": "लॉगिन के लिए उपयोगकर्ता चुनें"
+  },
+  "language": {
+    "select": "भाषा चुनें",
+    "en": "English",
+    "hi": "हिंदी",
+    "mr": "मराठी"
+  },
+  "common": {
+    "learnMore": "और जानें",
+    "viewAll": "सभी देखें",
+    "comingSoon": "जल्द आ रहा है",
+    "back": "वापस",
+    "clickToExplore": "क्षेत्रों का पता लगाने के लिए NMConnect3 पर टैप करें"
+  }
+}

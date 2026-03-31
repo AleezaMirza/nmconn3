@@ -1,0 +1,48 @@
+{
+  "app": {
+    "name": "NMConnect3",
+    "tagline": "Connecting Communities, Empowering Leaders",
+    "description": "NMConnect3 initiative for local community development and engagement"
+  },
+  "nav": {
+    "home": "Home",
+    "areas": "Areas",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "regions": {
+    "selectRegion": "Select a region to explore"
+  },
+  "areas": {
+    "title": "Our Areas",
+    "subtitle": "Six vibrant regions led by dedicated leaders",
+    "development": "Development",
+    "community": "Community",
+    "forum": "Forum",
+    "events": "Events"
+  },
+  "leader": {
+    "title": "Area Leader",
+    "activities": "Recent Activities",
+    "viewProfile": "View Profile"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "loginToAccess": "Login to access areas",
+    "selectUser": "Select a user to login"
+  },
+  "language": {
+    "select": "Select Language",
+    "en": "English",
+    "hi": "हिंदी",
+    "mr": "मराठी"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "comingSoon": "Coming Soon",
+    "back": "Back",
+    "clickToExplore": "Tap NMConnect3 to explore regions"
+  }
+}
